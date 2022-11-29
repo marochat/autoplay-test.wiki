@@ -33,7 +33,7 @@ Linux環境では、ユーザーアクションをトリガとせずにオーデ
 ```rust
 #[tauri::command]
 fn logging(mes: Option<String>) {
-    if let Some(val) = yes {
+    if let Some(val) = ｍes {
         println!("{}", val);
     }
 }
