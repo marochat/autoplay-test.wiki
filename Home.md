@@ -44,7 +44,7 @@ invoke('logging', {mes: 'audio play.'}).then(() => {
     new Audio('audio.mp3').play();
 });
 ```
-上記テストプログラムにおいても、sample3についてタイマー後のオーディオ処理の直前でinvokeをawaitすることで、オーディオの自動再生が出来るようになった。
+本テストプログラムにおいても、sample3についてタイマー後のオーディオ処理の直前でinvokeをawaitすることで、オーディオの自動再生が出来るようになった。
 [autoplay-test:test](https://github.com/marochat/autoplay-test/tree/test)
 
 ただしこれはあくまでも偶然の発見により「問題回避できたかも知れない」という結果のみであり、どの様なメカニズムこのような結果を得られたのかなどは不明。
